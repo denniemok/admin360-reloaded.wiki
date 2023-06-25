@@ -1,4 +1,4 @@
-### Support Ticket System: 
+### Support Ticket System
 **Foster Disciplined And Quality Service** <br>
 _Automated Queuing, Status Queries, Organised Notifications and Informative Statistics_
 
