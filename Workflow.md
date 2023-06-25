@@ -1,4 +1,4 @@
-**STEP 1: Creating Tickets (Player)** <br>
+### STEP 1: Creating Tickets (Player)
 A player, named Amy, opens a support ticket using "/ticket create [details]". Her request is then added to the next position of the queue following the principle of "First come, first serve".
 
 At this stage, Amy can:
