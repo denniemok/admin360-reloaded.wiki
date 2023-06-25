@@ -13,7 +13,9 @@ A staff, named David, proceeds to attend the next help request in the queue, whi
 Apart from /ticket next, David can:
 - manually pick a ticket from the queue using "/ticket pick <name>" based on the info from "/ticket list". <br>
 
-[2 options here] <br><br>
+[2 options here]
+
+<hr>
 
 ### STEP3: Processing Tickets (Staff)
 He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned players before closing the case, e.g. using /msg in-game.
