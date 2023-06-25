@@ -7,3 +7,5 @@ Have you ever been in a situation where many players need help, but there are on
 <hr>
 
 ### Motivation
+
+First released by Vidhu in 2013, Admin360 is a lightweight but essential tool at all time. The new version aims to bring this inactive plugin back to life together with several major improvements to its base. Not only does it feature bug fixes, revised performance, backward compatibility and customizable configuration, the new version also introduces many additional features and QoL changes.
