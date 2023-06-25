@@ -47,6 +47,8 @@ Apart from /ticket yes, Amy can:
 
 <hr>
 
+### Remarks
+
 - Technically, there are 4 kinds of ticket status:<br>
 **In Queue :** The ticket is still in the queue, waiting to be processed. <br>
 **In Progress :** It is when a staff is attending the request. <br>
