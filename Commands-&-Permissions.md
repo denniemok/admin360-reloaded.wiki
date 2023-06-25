@@ -1,13 +1,11 @@
-## Commands
-
 The following is the updated Commands and Permissions for Admin36-Reloaded 8.1.2. For the permissions to work, a permission plugin (eg. LuckPerms, PermissionEx, GroupManager, etc.) is required.
 
-Commands without Permissions
+### Commands without Permissions
 > /ticket, /ticket help - (no permission) - Display a list of commands <br>
 /admin360 help - (no permission) - Display a list of commands <br>
 /admin360 - (no permission) - Display Admin360 information
 
-Player Commands (admin360.player.*)
+### Player Commands (admin360.player.*)
 > []: Optional; <>: Compulsory <br>
 /ticket create [details] - (admin360.player.basic) - Create a new ticket. <br>
 /ticket cancel - (admin360.player.basic) - Remove your ticket from the queue. <br>
@@ -16,7 +14,7 @@ Player Commands (admin360.player.*)
 /ticket yes - (admin360.player.basic) - Feedback: Upvote a service. <br>
 /ticket no - (admin360.player.basic) - Feedback: Downvote a service.
 
-Staff Commands (admin360.staff.*)
+### Staff Commands (admin360.staff.*)
 >[]: Optional; <>: Compulsory
 
 STEP 1: Choosing a ticket
