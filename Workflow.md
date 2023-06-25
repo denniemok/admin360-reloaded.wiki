@@ -22,7 +22,9 @@ He is then teleported to Amy's location by Admin360. Please note that Admin360 d
 
 At this stage, David can:
 - teleport to Amy using "/ticket tp".
-- retrieve information of Amy's ticket using "/ticket info". <br><br>
+- retrieve information of Amy's ticket using "/ticket info".
+
+<hr>
 
 ### STEP4: Closing Tickets (Staff)
 After all the conversations, David closes the ticket by using "/ticket close". Amy'sticket is then done-marked. By following this workflow, your staff are able to process tickets one-by-one and to exercise their discretion case-by-case.
@@ -31,15 +33,19 @@ Apart from /ticket close, David can:
 - use "/ticket redirect <name>" to redirect the ticket to another staff if he is not able to handle it.
 - use "/ticket drop" if Amy's request is unreasonable. <br>
 
-[3 options here] <br><br>
+[3 options here]
+
+<hr>
 
 ### STEP5: Giving Feedback (Player)
 To ensure service quality, Amy is asked to give feedback about her service experience. David receives an honour point because Amy upvotes his service by typing "/ticket yes". A Green Creeper Firework is launched right at David's location to congratulate him.
 
 Apart from /ticket yes, Amy can:
-- use "/ticket no" to give David a bad rating if he isn't helpful at all.
+- use "/ticket no" to give David a bad rating if he isn't helpful at all. <br>
 
-[2 options here] <br><br>
+[2 options here]
+
+<hr>
 
 - Technically, there are 4 kinds of ticket status:<br>
 **In Queue :** The ticket is still in the queue, waiting to be processed. <br>
