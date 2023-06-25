@@ -5,7 +5,9 @@ At this stage, Amy can:
 - cancel the ticket using "/ticket cancel".
 - check the ticket status using "/ticket status". <br><br>
 
-**STEP2: Picking Tickets (Staff)** <br>
+<hr>
+
+### STEP2: Picking Tickets (Staff)
 A staff, named David, proceeds to attend the next help request in the queue, which is Amy's ticket, using "/ticket next".
 
 Apart from /ticket next, David can:
@@ -13,14 +15,14 @@ Apart from /ticket next, David can:
 
 [2 options here] <br><br>
 
-**STEP3: Processing Tickets (Staff)** <br>
+### STEP3: Processing Tickets (Staff)
 He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned players before closing the case, e.g. using /msg in-game.
 
 At this stage, David can:
 - teleport to Amy using "/ticket tp".
 - retrieve information of Amy's ticket using "/ticket info". <br><br>
 
-**STEP4: Closing Tickets (Staff)** <br>
+### STEP4: Closing Tickets (Staff)
 After all the conversations, David closes the ticket by using "/ticket close". Amy'sticket is then done-marked. By following this workflow, your staff are able to process tickets one-by-one and to exercise their discretion case-by-case.
 
 Apart from /ticket close, David can:
@@ -29,7 +31,7 @@ Apart from /ticket close, David can:
 
 [3 options here] <br><br>
 
-**STEP5: Giving Feedback (Player)** <br>
+### STEP5: Giving Feedback (Player)
 To ensure service quality, Amy is asked to give feedback about her service experience. David receives an honour point because Amy upvotes his service by typing "/ticket yes". A Green Creeper Firework is launched right at David's location to congratulate him.
 
 Apart from /ticket yes, Amy can:
