@@ -1,3 +1,10 @@
+Left Window: PPT_T (Player)
+Right Window: xWindwalker (Staff)
+
+![](https://proxy.spigotmc.org/285b7eeb769930dae575bd658bd462b2afac6b4d?url=https%3A%2F%2Fi.imgur.com%2FkSNRrC0.gif)
+
+<hr>
+
 ### STEP 1: Creating Tickets (Player)
 A player, named Amy, opens a support ticket using "/ticket create [details]". Her request is then added to the next position of the queue following the principle of "First come, first serve".
 
