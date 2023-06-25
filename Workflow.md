@@ -3,7 +3,7 @@ A player, named Amy, opens a support ticket using "/ticket create [details]". He
 
 At this stage, Amy can:
 - cancel the ticket using "/ticket cancel".
-- check the ticket status using "/ticket status". <br><br>
+- check the ticket status using "/ticket status".
 
 <hr>
 
