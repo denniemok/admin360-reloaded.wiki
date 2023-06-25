@@ -5,7 +5,7 @@ Right Window: xWindwalker (Staff)
 
 <hr>
 
-### STEP 1: Creating Tickets (Player)
+### Step 1: Creating Tickets (Player)
 A player, named Amy, opens a support ticket using "/ticket create [details]". Her request is then added to the next position of the queue following the principle of "First come, first serve".
 
 At this stage, Amy can:
@@ -14,7 +14,7 @@ At this stage, Amy can:
 
 <hr>
 
-### STEP2: Picking Tickets (Staff)
+### Step 2: Picking Tickets (Staff)
 A staff, named David, proceeds to attend the next help request in the queue, which is Amy's ticket, using "/ticket next".
 
 Apart from /ticket next, David can:
@@ -24,7 +24,7 @@ Apart from /ticket next, David can:
 
 <hr>
 
-### STEP3: Processing Tickets (Staff)
+### Step 3: Processing Tickets (Staff)
 He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned players before closing the case, e.g. using /msg in-game.
 
 At this stage, David can:
@@ -33,7 +33,7 @@ At this stage, David can:
 
 <hr>
 
-### STEP4: Closing Tickets (Staff)
+### Step 4: Closing Tickets (Staff)
 After all the conversations, David closes the ticket by using "/ticket close". Amy'sticket is then done-marked. By following this workflow, your staff are able to process tickets one-by-one and to exercise their discretion case-by-case.
 
 Apart from /ticket close, David can:
@@ -44,7 +44,7 @@ Apart from /ticket close, David can:
 
 <hr>
 
-### STEP5: Giving Feedback (Player)
+### Step 5: Giving Feedback (Player)
 To ensure service quality, Amy is asked to give feedback about her service experience. David receives an honour point because Amy upvotes his service by typing "/ticket yes". A Green Creeper Firework is launched right at David's location to congratulate him.
 
 Apart from /ticket yes, Amy can:
