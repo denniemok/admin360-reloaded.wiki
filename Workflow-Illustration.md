@@ -72,3 +72,5 @@ Completed : Eveything is done. The details of that ticket will be stored as a hi
 4. It's so hard for me to explain everything here. Just give it a try, then you will know how it works!
 
 <hr>
+
+This project is released under [MIT License](https://opensource.org/license/mit/).
