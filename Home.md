@@ -12,6 +12,4 @@ First released by Vidhu in 2013, Admin360 is a lightweight but essential tool at
 
 <hr>
 
-Written by Dennie
-
 This project is released under [MIT License](https://opensource.org/license/mit/).
