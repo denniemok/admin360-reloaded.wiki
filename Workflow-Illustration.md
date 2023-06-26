@@ -6,49 +6,49 @@ Right Window: xWindwalker (Staff)
 <hr>
 
 ### Step 1: Creating Tickets (Player)
-A player, named Amy, opens a support ticket using "/ticket create [details]". Her request is then added to the next position of the queue following the principle of "First come, first serve".
+A player, named Amy, opens a support ticket using `/ticket create [details]`. Her request is then added to the next position of the queue following the principle of "First come, first serve".
 
 At this stage, Amy can:
-- cancel the ticket using "/ticket cancel".
-- check the ticket status using "/ticket status".
+- cancel the ticket using `/ticket cancel`.
+- check the ticket status using `/ticket status`.
 
 <hr>
 
 ### Step 2: Picking Tickets (Staff)
-A staff, named David, proceeds to attend the next help request in the queue, which is Amy's ticket, using "/ticket next".
+A staff, named David, proceeds to attend the next help request in the queue, which is Amy's ticket, using `/ticket next`.
 
-Apart from /ticket next, David can:
-- manually pick a ticket from the queue using "/ticket pick <name>" based on the info from "/ticket list". <br>
+Apart from `/ticket next`, David can:
+- manually pick a ticket from the queue using `/ticket pick <name>` based on the info from `/ticket list`. <br>
 
 [2 options here]
 
 <hr>
 
 ### Step 3: Processing Tickets (Staff)
-He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned players before closing the case, e.g. using /msg in-game.
+He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned players before closing the case, e.g. using `/msg` in-game.
 
 At this stage, David can:
-- teleport to Amy using "/ticket tp".
-- retrieve information of Amy's ticket using "/ticket info".
+- teleport to Amy using `/ticket tp`.
+- retrieve information of Amy's ticket using `/ticket info`.
 
 <hr>
 
 ### Step 4: Closing Tickets (Staff)
-After all the conversations, David closes the ticket by using "/ticket close". Amy'sticket is then done-marked. By following this workflow, your staff are able to process tickets one-by-one and to exercise their discretion case-by-case.
+After all the conversations, David closes the ticket by using `/ticket close`. Amy'sticket is then done-marked. By following this workflow, your staff are able to process tickets one-by-one and to exercise their discretion case-by-case.
 
-Apart from /ticket close, David can:
-- use "/ticket redirect <name>" to redirect the ticket to another staff if he is not able to handle it.
-- use "/ticket drop" if Amy's request is unreasonable. <br>
+Apart from `/ticket close`, David can:
+- use `/ticket redirect <name>` to redirect the ticket to another staff if he is not able to handle it.
+- use `/ticket drop` if Amy's request is unreasonable. <br>
 
 [3 options here]
 
 <hr>
 
 ### Step 5: Giving Feedback (Player)
-To ensure service quality, Amy is asked to give feedback about her service experience. David receives an honour point because Amy upvotes his service by typing "/ticket yes". A Green Creeper Firework is launched right at David's location to congratulate him.
+To ensure service quality, Amy is asked to give feedback about her service experience. David receives an honour point because Amy upvotes his service by typing `/ticket yes`. A Green Creeper Firework is launched right at David's location to congratulate him.
 
-Apart from /ticket yes, Amy can:
-- use "/ticket no" to give David a bad rating if he isn't helpful at all. <br>
+Apart from `/ticket yes`, Amy can:
+- use `/ticket no` to give David a bad rating if he isn't helpful at all. <br>
 
 [2 options here]
 
@@ -60,13 +60,13 @@ Apart from /ticket yes, Amy can:
 **In Queue :** The ticket is still in the queue, waiting to be processed. <br>
 **In Progress :** It is when a staff is attending the request. <br>
 **Awaiting Feedback :** It is when the ticket is closed, but the player still hasn't given any feedback.
-Completed : Eveything is done. The details of that ticket will be stored as a historical record in the database. Tips: /ticket history
+Completed : Eveything is done. The details of that ticket will be stored as a historical record in the database, e.g., `/ticket history`
 
 
 2. When a player leaves the server, he/she will be removed from the system even if his/her tickets are in any of the statuses (except for the completed tickets).
 
 
-3. When a player joins the server, if he/she has the permission "admin360.staff.basic", then he/she will receive staff notifications.
+3. When a player joins the server, if he/she has the permission `admin360.staff.basic`, then he/she will receive staff notifications.
 
 
 4. It's so hard for me to explain everything here. Just give it a try, then you will know how it works!
