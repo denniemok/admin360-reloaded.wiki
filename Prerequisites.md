@@ -9,8 +9,4 @@
 
 <hr>
 
-### Compilation
-
-<hr>
-
 This project is released under [MIT License](https://opensource.org/license/mit/).
