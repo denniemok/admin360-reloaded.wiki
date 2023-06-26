@@ -54,7 +54,7 @@ Apart from `/ticket yes`, Amy can:
 
 <hr>
 
-### Remarks
+### Special Remarks
 
 1. Technically, there are 4 kinds of ticket status:<br>
 **In Queue :** The ticket is still in the queue, waiting to be processed. <br>
