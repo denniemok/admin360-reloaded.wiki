@@ -25,7 +25,7 @@ Apart from `/ticket next`, David can:
 <hr>
 
 ### Step 3: Processing Tickets (Staff)
-He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned players before closing the case, e.g. using `/msg` in-game.
+He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned players before closing the case, e.g., using `/msg` in-game.
 
 At this stage, David can:
 - teleport to Amy using `/ticket tp`.
