@@ -49,8 +49,9 @@
 **Reload Config**
 * `/admin360 reload` - (admin360.staff.reload) - Reload the config file.
 
+<hr>
 
-**IMPORTANT** <br>
+### Remarks
 These permissions are not given to any user groups by default. You have to add them to the suitable permission group(s) by yourself. Admin360 will recognise those who have the permission `admin360.staff.basic` as staff when they join the server.
 
 To prevent boosting, your staff with permission `admin360.staff.basic` will not be allowed to use the command `/ticket create` by default. This is a hard-coded anti-exploit mechanism. 
