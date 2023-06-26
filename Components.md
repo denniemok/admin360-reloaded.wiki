@@ -1,3 +1,7 @@
+<p align="center" width="100%">
+    <img width="80%" src="https://proxy.spigotmc.org/262cacebfbba5aa949b3b62fffd8d9875773f1f7?url=https%3A%2F%2Fi.imgur.com%2FXNAfwhc.gif">
+</p>
+
 ### Support Ticket System
 **Foster Disciplined And Quality Service** <br>
 _Automated Queuing, Status Queries, Organised Notifications and Informative Statistics_
