@@ -1,7 +1,7 @@
 As of **8.1.2b**:
 
 ### Commands without Permissions
-* /ticket, /ticket help - (no permission) - Display a list of commands <br>
+* `/ticket`, `/ticket help` - (no permission) - Display a list of commands <br>
 * /admin360 help - (no permission) - Display a list of commands <br>
 * /admin360 - (no permission) - Display Admin360 information
 
