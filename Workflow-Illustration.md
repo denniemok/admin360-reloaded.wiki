@@ -59,8 +59,8 @@ Apart from `/ticket yes`, Amy can:
 1. Technically, there are 4 kinds of ticket status:<br>
 **In Queue :** The ticket is still in the queue, waiting to be processed. <br>
 **In Progress :** It is when a staff is attending the request. <br>
-**Awaiting Feedback :** It is when the ticket is closed, but the player still hasn't given any feedback.
-Completed : Eveything is done. The details of that ticket will be stored as a historical record in the database, e.g., `/ticket history`
+**Awaiting Feedback :** It is when the ticket is closed, but the player still hasn't given any feedback. <br>
+**Completed :** Eveything is done. The details of that ticket will be stored as a historical record in the database, e.g., `/ticket history`
 
 
 2. When a player leaves the server, he/she will be removed from the system even if his/her tickets are in any of the statuses (except for the completed tickets).
