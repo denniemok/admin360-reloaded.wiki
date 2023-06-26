@@ -1,5 +1,3 @@
-### Server
-
 - Java 8+
 - SQLite (org.sqlite.jdbc) or MySQL (com.mysql.jdbc) Drivers
 (Should have been installed by your hosting providers by default)
