@@ -1,19 +1,20 @@
-As of **8.1.2b**:
-
 ### Commands without Permissions
 * `/ticket`, `/ticket help` - (no permission) - Display a list of commands <br>
-* /admin360 help - (no permission) - Display a list of commands <br>
-* /admin360 - (no permission) - Display Admin360 information
+* `/admin360 help` - (no permission) - Display a list of commands <br>
+* `/admin360` - (no permission) - Display Admin360 information
 
+<hr>
 
 ### Player Commands (admin360.player.*)
 []: Optional; <>: Compulsory <br>
-* /ticket create [details] - (admin360.player.basic) - Create a new ticket. <br>
-* /ticket cancel - (admin360.player.basic) - Remove your ticket from the queue. <br>
-* /ticket status - (admin360.player.status) - Check your ticket status. <br>
-* /ticket stats - (admin360.player.stats) - View ticket statistics. <br>
-* /ticket yes - (admin360.player.basic) - Feedback: Upvote a service. <br>
-* /ticket no - (admin360.player.basic) - Feedback: Downvote a service.
+* `/ticket create [details]` - (admin360.player.basic) - Create a new ticket. <br>
+* `/ticket cancel` - (admin360.player.basic) - Remove your ticket from the queue. <br>
+* `/ticket status` - (admin360.player.status) - Check your ticket status. <br>
+* `/ticket stats` - (admin360.player.stats) - View ticket statistics. <br>
+* `/ticket yes` - (admin360.player.basic) - Feedback: Upvote a service. <br>
+* `/ticket no` - (admin360.player.basic) - Feedback: Downvote a service.
+
+<hr>
 
 ### Staff Commands (admin360.staff.*)
 []: Optional; <>: Compulsory
