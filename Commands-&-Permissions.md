@@ -1,4 +1,4 @@
-The following is the updated Commands and Permissions for Admin36-Reloaded 8.1.2. For the permissions to work, a permission plugin (eg. LuckPerms, PermissionEx, GroupManager, etc.) is required.
+As of **8.1.2b**:
 
 ### Commands without Permissions
 > /ticket, /ticket help - (no permission) - Display a list of commands <br>
