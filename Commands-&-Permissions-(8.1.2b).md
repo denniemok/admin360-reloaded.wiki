@@ -25,12 +25,10 @@
 * `/ticker next` - (admin360.staff.basic) - Proceed to process the next ticket in the queue. Good for those who are indecisive.
 [2 options here: You either pick one or do the next one.]
 
-
 **STEP 2: Processing a ticket**
 * `/ticket tp` - (admin360.staff.tp) - Teleport to the player who opened the ticket that you are processing
 * `/ticket info` - (admin360.staff.info) - Retrieve the details about the ticket that you are processing
 [Use other plugins for the communication part. e.g. /msg, /reply, etc.]
-
 
 **STEP 3: Making a decision**
 * `/ticket redirect <name>` - (admin360.staff.redirect) - Redirect the ticket to another staff if it can only be resolved by staff of senior rank.
