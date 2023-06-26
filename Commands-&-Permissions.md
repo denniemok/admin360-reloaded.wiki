@@ -1,12 +1,12 @@
 As of **8.1.2b**:
 
 ### Commands without Permissions
-> /ticket, /ticket help - (no permission) - Display a list of commands <br>
-/admin360 help - (no permission) - Display a list of commands <br>
-/admin360 - (no permission) - Display Admin360 information
+* /ticket, /ticket help - (no permission) - Display a list of commands <br>
+* /admin360 help - (no permission) - Display a list of commands <br>
+* /admin360 - (no permission) - Display Admin360 information
 
 ### Player Commands (admin360.player.*)
-> []: Optional; <>: Compulsory <br>
+[]: Optional; <>: Compulsory <br>
 /ticket create [details] - (admin360.player.basic) - Create a new ticket. <br>
 /ticket cancel - (admin360.player.basic) - Remove your ticket from the queue. <br>
 /ticket status - (admin360.player.status) - Check your ticket status. <br>
