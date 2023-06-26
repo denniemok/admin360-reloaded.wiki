@@ -12,7 +12,7 @@ Have you ever been in a situation where many players need help, but there are on
 First released by Vidhu in 2013, Admin360 is a lightweight and yet a very essential community relations tool for server owners. The new version aims to bring this inactive plugin (since 2013) back to life together with several major improvements to its base. Not only does it feature bug fixes, revised performance, forward compatibility and customizable configuration, the new version also introduces many additional features and QoL changes. <br><br>
 
 <p align="center" width="100%">
-    <img width="80%" src="https://i.imgur.com/kSNRrC0.gif">
+    <img width="90%" src="https://proxy.spigotmc.org/285b7eeb769930dae575bd658bd462b2afac6b4d?url=https%3A%2F%2Fi.imgur.com%2FkSNRrC0.gif">
 </p>
 
 <hr>
