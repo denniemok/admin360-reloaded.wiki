@@ -53,3 +53,5 @@ Code (Text):
 e.g., '&x&9&6&c&3&e&bPermission Denied!'
 
 <hr>
+
+This project is released under [MIT License](https://opensource.org/license/mit/).
