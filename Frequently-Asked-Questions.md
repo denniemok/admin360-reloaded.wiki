@@ -32,9 +32,8 @@ $1 here means parsing all latter arguments from the old command to the new comma
 <hr>
 
 ### I got garbled messages â–²!
-If you are having issues with garbled characters in the config.yml because maybe you have typed in some special Unicode symbols or some Chinese texts (e.g., â–² = ▲), then try adding the "-Dfile.encoding=UTF-8" java flag to the startup script of your server, just like this:
-Code (Text):
-java -Dfile.encoding=UTF-8 -jar server.jar
+If you are having issues with garbled characters in the config.yml because maybe you have typed in some special Unicode symbols or some Chinese texts (e.g., â–² = ▲), then try adding the "-Dfile.encoding=UTF-8" java flag to the startup script of your server, just like this:<br>
+`java -Dfile.encoding=UTF-8 -jar server.jar`<br>
 This issue often happens if you run your server on Mircosoft Windows.
 
 <hr>
@@ -45,11 +44,9 @@ Just ignore that silly warning because the plugin will still work without any pr
 <hr>
 
 ### How to use hex colour code?
-You can use hex colour code in any plugins that support legacy '&' colour code. Let's say you want to give a light blue colour for a message, something like #96c3eb. You just have to put &x&9&6&c&3&e&b in front of that message and it will work!
-Code (Text):
-Conversion: #96c3eb → &x&9&6&c&3&e&b
-Code (Text):
-e.g., '&x&9&6&c&3&e&bPermission Denied!'
+You can use hex colour code in any plugins that support legacy '&' colour code. Let's say you want to give a light blue colour for a message, something like #96c3eb. You just have to put &x&9&6&c&3&e&b in front of that message and it will work! <br>
+`Conversion: #96c3eb → &x&9&6&c&3&e&b`<br>
+`'&x&9&6&c&3&e&bPermission Denied!'`
 
 <hr>
 
