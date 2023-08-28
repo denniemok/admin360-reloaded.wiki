@@ -23,10 +23,10 @@ Let's say you don't want "/ticket" to be the primary command. You want "/request
 **Step 1**: Find a file called "commands.yml" in your server repository. Open it with a text editor. <br>
 **Step 2**: Edit it according to the example below and save it. <br>
 $1 here means parsing all latter arguments from the old command to the new command so that under all conditions /request xxx is the same as /ticket xxx. <br>
-command-block-overrides: [] <br>
-aliases: <br>
-  request: <br>
-  - ticket $1- <br>
+`command-block-overrides: [] <br>`
+`aliases: <br>`
+  `request: <br>`
+  `- ticket - <br>`
 **Step 3**: Restart your server.
 
 <hr>
