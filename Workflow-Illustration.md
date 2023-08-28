@@ -9,8 +9,8 @@ Right Window: xWindwalker (Staff)
 A player, named Amy, opens a support ticket using `/ticket create [details]`. Her request is then added to the next position of the queue following the principle of "First come, first serve".
 
 At this stage, Amy can:
-- cancel the ticket using `/ticket cancel`.
-- check the ticket status using `/ticket status`.
+- Cancel the ticket using `/ticket cancel`.
+- Check the ticket status using `/ticket status`.
 
 <hr>
 
@@ -28,17 +28,17 @@ Apart from `/ticket next`, David can:
 He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned players before closing the case, e.g., using `/msg` in-game.
 
 At this stage, David can:
-- teleport to Amy using `/ticket tp`.
-- retrieve information of Amy's ticket using `/ticket info`.
+- Teleport to Amy using `/ticket tp`.
+- Retrieve information on Amy's ticket using `/ticket info`.
 
 <hr>
 
 ### Step 4: Closing Tickets (Staff)
-After all the conversations, David closes the ticket by using `/ticket close`. Amy'sticket is then done-marked. By following this workflow, your staff are able to process tickets one-by-one and to exercise their discretion case-by-case.
+After all the conversations, David closes the ticket by using `/ticket close`. Amy's ticket is then done-marked. By following this workflow, your staff are able to process tickets one by one and exercise their discretion case-by-case.
 
 Apart from `/ticket close`, David can:
-- use `/ticket redirect <name>` to redirect the ticket to another staff if he is not able to handle it.
-- use `/ticket drop` if Amy's request is unreasonable. <br>
+- Use `/ticket redirect <name>` to redirect the ticket to another staff if he is not able to handle it.
+- Use `/ticket drop` if Amy's request is unreasonable. <br>
 
 [3 options here]
 
@@ -48,7 +48,7 @@ Apart from `/ticket close`, David can:
 To ensure service quality, Amy is asked to give feedback about her service experience. David receives an honour point because Amy upvotes his service by typing `/ticket yes`. A Green Creeper Firework is launched right at David's location to congratulate him.
 
 Apart from `/ticket yes`, Amy can:
-- use `/ticket no` to give David a bad rating if he isn't helpful at all. <br>
+- Use `/ticket no` to give David a bad rating if he isn't helpful at all. <br>
 
 [2 options here]
 
@@ -57,10 +57,10 @@ Apart from `/ticket yes`, Amy can:
 ### Special Remarks
 
 1. Technically, there are 4 kinds of ticket status:<br>
-**In Queue :** The ticket is still in the queue, waiting to be processed. <br>
-**In Progress :** It is when a staff is attending the request. <br>
-**Awaiting Feedback :** It is when the ticket is closed, but the player still hasn't given any feedback. <br>
-**Completed :** Eveything is done. The details of that ticket will be stored as a historical record in the database, i.e., `/ticket history`.
+**In Queue:** The ticket is still in the queue, waiting to be processed. <br>
+**In Progress:** It is when a staff is attending the request. <br>
+**Awaiting Feedback:** It is when the ticket is closed, but the player still hasn't given any feedback. <br>
+**Completed:** Everything is done. The details of that ticket will be stored as a historical record in the database, i.e., `/ticket history`.
 
 
 2. When a player leaves the server, he/she will be removed from the system even if his/her tickets are in any of the statuses (except for the completed tickets).
