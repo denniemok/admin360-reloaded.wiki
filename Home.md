@@ -17,10 +17,6 @@ Have you ever been in a situation where many players need help, but there are on
 
 First released by Vidhu in 2013, Admin360 is a lightweight and yet a very essential community relations tool for Minecraft server owners. The new version aims to bring this inactive plugin (since 2013) back to life together with several major improvements to its base. Not only does it feature bug fixes, revised performance, forward compatibility and customizable configuration, but this version also introduces many additional features and QoL changes. <br><br>
 
-## Is this just "another" ticket plugin?
-
-Not quite really. Although we call the thingy that a player opens a "ticket", it's actually more accurate if we call that thingy a "help request". In fact, Admin360 is more like an advanced version of /helpop because it only handles active requests from players who are online. So, technically, it's a real-time queuing system designed for a busy server that requires processing or managing a whole lot of in-game requests. Admin360 also includes a feedback and statistics system so that you can always keep track of how your staff team performs, as well as to keep your staff motivated at work. Overall, it's a pretty simple yet fully functional customer experience add-on for your server!
-
 <hr>
 
 This project is released under [MIT License](https://opensource.org/license/mit/).
