@@ -20,7 +20,7 @@
 []: Optional; <>: Compulsory
 
 **STEP 1: Choosing a ticket**
-* `/ticket list` - (admin360.staff.basic) - Display a list of tickets in the queue await to be processed. A handy tool for /ticket pick.
+* `/ticket list` - (admin360.staff.basic) - Display a list of tickets in the queue awaiting to be processed. A handy tool for /ticket pick.
 * `/ticket pick <name>` - (admin360.staff.basic) - Hand-pick a ticket from the queue, often based on the info from /ticket list.
 * `/ticker next` - (admin360.staff.basic) - Proceed to process the next ticket in the queue. Good for those who are indecisive.
 [2 options here: You either pick one or do the next one.]
@@ -41,7 +41,7 @@
 * `/ticket delete <name>` - (admin360.staff.delete) - Delete silently everything related to a particular player regardless of his/her ticket status (except for completed tickets).
 
 **Honor Points System**
-* `/ticket hpstats [name]` - (admin360.staff.hpstats) - Display honor points statistics.
+* `/ticket hpstats [name]` - (admin360.staff.hpstats) - Display honour points statistics.
 * `/ticket hptop [#]` - (admin360.staff.hptop) - Display honor points leaderboard.
 * `/ticket history [#]` - (admin360.staff.history) - Print honor points history. This can also be used as ticket history.
 * `/ticket hpreset <name>` - (admin360.staff.hpreset) - Reset all records of a particular staff. It will also affect his or her records in /ticket history.
