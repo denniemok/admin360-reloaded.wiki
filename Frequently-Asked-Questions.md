@@ -22,11 +22,11 @@ No, this plugin stores records based on case-sensitive names of players. If some
 Let's say you don't want "/ticket" to be the primary command. You want "/request" instead. How to do that? Well, it's something quite simple to do. <br>
 **Step 1**: Find a file called "commands.yml" in your server repository. Open it with a text editor. <br>
 **Step 2**: Edit it according to the example below and save it. <br>
-$1 here means parsing all latter arguments from the old command to the new command so that under all conditions /request xxx is the same as /ticket xxx.
-> command-block-overrides: []
-> aliases:
->   request:
->   - ticket -
+$1 here means parsing all latter arguments from the old command to the new command so that under all conditions /request xxx is the same as /ticket xxx. <br>
+command-block-overrides: [] <br>
+aliases: <br>
+  request: <br>
+  - ticket $1- <br>
 **Step 3**: Restart your server.
 
 <hr>
