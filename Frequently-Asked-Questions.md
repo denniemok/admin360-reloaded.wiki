@@ -26,7 +26,8 @@ $1 here means parsing all latter arguments from the old command to the new comma
 > command-block-overrides: []
 > aliases:
 >   request:
->   - ticket - <br>
+>   - ticket -
+<br>
 **Step 3**: Restart your server.
 
 <hr>
