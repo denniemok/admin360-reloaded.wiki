@@ -5,4 +5,4 @@
 
 <hr>
 
-This project is released under [MIT License](https://opensource.org/license/mit/).
+This project is released under the [MIT License](https://opensource.org/license/mit/).
