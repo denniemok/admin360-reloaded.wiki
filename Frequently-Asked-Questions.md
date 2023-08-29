@@ -50,4 +50,4 @@ You can use hex colour code in any plugins that support legacy '&' colour code. 
 
 <hr>
 
-This project is released under [MIT License](https://opensource.org/license/mit/).
+This project is released under the [MIT License](https://opensource.org/license/mit/).
