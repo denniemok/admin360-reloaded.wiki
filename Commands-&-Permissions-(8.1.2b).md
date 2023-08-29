@@ -58,4 +58,4 @@ To prevent boosting, your staff with permission `admin360.staff.basic` will not 
 
 <hr>
 
-This project is released under [MIT License](https://opensource.org/license/mit/).
+This project is released under the [MIT License](https://opensource.org/license/mit/).
