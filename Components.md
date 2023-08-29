@@ -14,4 +14,4 @@ The feedback system allows users to express their satisfaction with the service 
 
 <hr>
 
-This project is released under [MIT License](https://opensource.org/license/mit/).
+This project is released under the [MIT License](https://opensource.org/license/mit/).
