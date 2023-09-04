@@ -43,7 +43,7 @@
 * `/ticket remove <name>` - (admin360.staff.remove) - Remove silently a target from all stages regardless of status.
 * `/ticket purge [stage]` - (admin360.staff.purge) - Remove all requests of a particular stage.
 
-[Possible stages: pending, attending, completing, all]
+[Possible stages: pending (default), attending, completing, all]
 
 **Honor Points System**
 * `/ticket hpstats [name]` - (admin360.staff.hpstats) - Display honour points statistics.
