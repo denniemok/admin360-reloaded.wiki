@@ -57,7 +57,7 @@
 <hr>
 
 ### Special Remarks
-These permissions are not given to any user groups by default (except for OPs). You will have to manually add the nodes to any suitable permission group(s) on your server. Admin360 will recognise those who have the permission `admin360.staff.basic` as "staff" when they join the server.
+These permissions are not given to any user groups by default (except for OPs). You will have to manually add the nodes to any suitable permission group(s) on your server. Admin360 will recognise those who have the permission `admin360.staff.basic` as staff when they join the server.
 
 To prevent boosting, staff with permission `admin360.staff.basic` will be blocked from using the commands `/ticket create` and `/ticket cancel`. This is a hard-coded anti-exploit mechanism. 
 
