@@ -32,12 +32,12 @@
 
 **STEP 3: Making a decision**
 * `/ticket transfer <name>` - (admin360.staff.transfer) - Transfer the ticket to another staff.
-* `/ticket drop` - (admin360.staff.drop) - Drop the ticket. Especially useful for rejecting silly questions or unreasonable requests.
+* `/ticket drop` - (admin360.staff.drop) - Drop the ticket. Especially useful for rejecting unreasonable requests.
 * `/ticket close` - (admin360.staff.basic) - Close and done-mark the request.
 [3 options here: You either redirect the ticket to someone else, drop it or close it.]
 
 **Removal Tools**
-* `/ticket purge [type]` - (admin360.staff.purge) - Remove all tickets in a particular stage.
+* `/ticket purge [type]` - (admin360.staff.purge) - Remove all tickets in a particular stage. <br>
 Possible type: pending, attending, completing, all
 * `/ticket delete <name>` - (admin360.staff.delete) - Delete silently a target from all stages regardless of his/her ticket status.
 
@@ -45,7 +45,7 @@ Possible type: pending, attending, completing, all
 * `/ticket hpstats [name]` - (admin360.staff.hpstats) - Display honour points statistics.
 * `/ticket hptop [#]` - (admin360.staff.hptop) - Display honor points leaderboard.
 * `/ticket history [#]` - (admin360.staff.history) - Print honor points history. This can also be used as ticket history.
-* `/ticket hpreset <name>` - (admin360.staff.hpreset) - Reset all records of a particular staff. It will also affect his or her records in /ticket history.
+* `/ticket hpreset <name>` - (admin360.staff.hpreset) - Reset all history entries of a particular staff.
 
 **Reload Config**
 * `/admin360 reload` - (admin360.staff.reload) - Reload the config file.
