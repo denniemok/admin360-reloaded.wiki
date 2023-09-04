@@ -31,14 +31,15 @@
 [Use other plugins for the communication part. e.g., `/msg`, `/reply`, etc.]
 
 **STEP 3: Making a decision**
-* `/ticket redirect <name>` - (admin360.staff.redirect) - Redirect the ticket to another staff if it can only be resolved by staff of senior rank.
+* `/ticket transfer <name>` - (admin360.staff.transfer) - Transfer the ticket to another staff if it can only be resolved by staff of a senior rank.
 * `/ticket drop` - (admin360.staff.drop) - Drop or abandon the ticket, maybe because the one who opened the ticket asked silly questions or raised unreasonable requests. This can avoid receiving a revenge rating from some bad guys.
 * `/ticket close` - (admin360.staff.basic) - Close and done-mark the ticket.
 [3 options here: You either redirect the ticket to someone else, drop it or close it.]
 
 **Removal Tools**
-* `/ticket purge` - (admin360.staff.purge) - Remove all tickets in the queue.
-* `/ticket delete <name>` - (admin360.staff.delete) - Delete silently everything related to a particular player regardless of his/her ticket status (except for completed tickets).
+* `/ticket purge [type]` - (admin360.staff.purge) - Remove all tickets in a particular stage.
+Possible type: pending, attending, completing, all
+* `/ticket delete <name>` - (admin360.staff.delete) - Delete silently a target from all stages regardless of his/her ticket status.
 
 **Honor Points System**
 * `/ticket hpstats [name]` - (admin360.staff.hpstats) - Display honour points statistics.
