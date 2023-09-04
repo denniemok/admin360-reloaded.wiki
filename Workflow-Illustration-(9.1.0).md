@@ -33,7 +33,7 @@ At this stage, David can:
 
 <hr>
 
-### Step 4: Closing Tickets (Staff)
+### Step 4: Closing Tickets (Staff-In-Action)
 After all the conversations, David closes the ticket using `/ticket close`. Amy's ticket is then done-marked. By following this workflow, your staff are able to process tickets one by one and exercise their discretion case-by-case.
 
 Apart from `/ticket close`, David can:
@@ -44,7 +44,7 @@ Apart from `/ticket close`, David can:
 
 <hr>
 
-### Step 5: Giving Feedback (Player)
+### Step 5: Giving Feedback (Player-In-Action)
 To ensure service quality, Amy is asked to give a review regarding her service experience. David receives an honour point because Amy upvotes his service by typing `/ticket yes`. A Green Creeper Firework is launched right at David's location to congratulate him.
 
 Apart from `/ticket yes`, Amy can:
