@@ -1,17 +1,17 @@
 ### Commands without Permissions
-* `/ticket`, `/ticket help` - (no permission) - Display a list of commands <br>
-* `/admin360 help` - (no permission) - Display a list of commands <br>
+* `/ticket`, `/ticket help` - (no permission) - Display a list of commands
+* `/admin360 help` - (no permission) - Display a list of commands
 * `/admin360` - (no permission) - Display Admin360 information
 
 <hr>
 
 ### Player Commands (admin360.player.*)
-[]: Optional; <>: Compulsory <br>
-* `/ticket create [details]` - (admin360.player.basic) - Create a new request. <br>
-* `/ticket cancel` - (admin360.player.basic) - Cancel your request. <br>
-* `/ticket status` - (admin360.player.status) - Query your status. <br>
-* `/ticket stats` - (admin360.player.stats) - View overall statistics. <br>
-* `/ticket yes` - (admin360.player.basic) - Feedback: Upvote a service. <br>
+[]: Optional; <>: Compulsory
+* `/ticket create [details]` - (admin360.player.basic) - Create a new request.
+* `/ticket cancel` - (admin360.player.basic) - Cancel your request.
+* `/ticket status` - (admin360.player.status) - Query your status.
+* `/ticket stats` - (admin360.player.stats) - View overall statistics.
+* `/ticket yes` - (admin360.player.basic) - Feedback: Upvote a service.
 * `/ticket no` - (admin360.player.basic) - Feedback: Downvote a service.
 
 <hr>
@@ -20,14 +20,16 @@
 []: Optional; <>: Compulsory
 
 **STEP 1: Choosing a ticket**
-* `/ticket list` - (admin360.staff.basic) - Display a list of requests in the Pending Queue. A handy tool for `/ticket select`.
+* `/ticket list` - (admin360.staff.basic) - Display a list of requests in the Pending Queue.
 * `/ticket select <name>` - (admin360.staff.basic) - Hand-pick a request from the Pending Queue.
-* `/ticker next` - (admin360.staff.basic) - Attend to the next request in the Pending Queue. Good for those who are indecisive.
+* `/ticker next` - (admin360.staff.basic) - Attend to the next request in the Pending Queue.
+
 [2 options here: You either pick one or do the next one.]
 
 **STEP 2: Processing a ticket**
 * `/ticket tp` - (admin360.staff.teleport) - Teleport yourself to the requester.
 * `/ticket info` - (admin360.staff.info) - Retrieve information of the request.
+
 [Use other plugins for the communication part. e.g., `/msg`, `/reply`, etc.]
 
 **STEP 3: Making a decision**
