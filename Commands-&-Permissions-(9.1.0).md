@@ -46,7 +46,7 @@
 
 [Possible stages: pending (default), attending, completing, all]
 
-**Honor Points System**
+**Honour Points System**
 * `/ticket hpstats [name]` - (admin360.staff.hpstats) - Display honour points statistics.
 * `/ticket hptop [line]` - (admin360.staff.hptop) - Display honour points leaderboard.
 * `/ticket history [line]` - (admin360.staff.history) - Print honour points history, which can be viewed as ticket history.
