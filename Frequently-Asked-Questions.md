@@ -45,10 +45,10 @@ Just ignore that silly warning because the plugin will still work without any pr
 
 ### How to use hex colour code?
 You can use hex colour code in any plugins that support legacy '&' colour code. Let's say you want to give a light blue colour for a message, something like #96c3eb. You just have to put &x&9&6&c&3&e&b in front of that message and it will work! <br>
-`Conversion: #96c3eb → &x&9&6&c&3&e&b`<br>
+Conversion: `#96c3eb → &x&9&6&c&3&e&b`<br>
 `'&x&9&6&c&3&e&bPermission Denied!'`
 
-As of 9.1.0, the plugin supports the colouring of chat messages with HEX codes on 1.16+ servers.
+As of 9.1.0, the plugin supports the colouring of chat messages with HEX codes on 1.16+ servers.<br>
 Example: `"#e69296Your ping is #c8a2c8%ping% #e69296ms."`
 
 <hr>
