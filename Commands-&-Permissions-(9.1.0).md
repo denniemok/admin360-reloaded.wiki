@@ -2,7 +2,7 @@
 * `/ticket`, `/ticket help` - (no permission) - Display a list of commands
 * `/admin360 help` - (no permission) - Display a list of commands
 * `/admin360` - (no permission) - Display Admin360 information
-* `/request`, `/helpop` - (aliases) - Aliases of /ticket.
+* `/request`, `/helpop` - (no permission) - Aliases of /ticket.
 
 <hr>
 
