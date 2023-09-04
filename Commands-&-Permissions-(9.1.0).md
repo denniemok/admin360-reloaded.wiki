@@ -40,15 +40,15 @@
 [3 options here: You either redirect the ticket to someone else, drop it or close it.]
 
 **Removal Tools**
-* `/ticket delete <name>` - (admin360.staff.delete) - Delete silently a target from all stages regardless of status.
-* `/ticket purge [type]` - (admin360.staff.purge) - Remove all tickets in a particular stage.
+* `/ticket remove <name>` - (admin360.staff.remove) - Remove silently a target from all stages regardless of status.
+* `/ticket purge [stage]` - (admin360.staff.purge) - Remove all tickets in a particular stage.
 
-[Possible types: pending, attending, completing, all]
+[Possible stages: pending, attending, completing, all]
 
 **Honor Points System**
 * `/ticket hpstats [name]` - (admin360.staff.hpstats) - Display honour points statistics.
-* `/ticket hptop [#]` - (admin360.staff.hptop) - Display honor points leaderboard.
-* `/ticket history [#]` - (admin360.staff.history) - Print honor points history. This can also be used as ticket history.
+* `/ticket hptop [line]` - (admin360.staff.hptop) - Display honour points leaderboard.
+* `/ticket history [line]` - (admin360.staff.history) - Print honour points history. This can also be used as ticket history.
 * `/ticket hpreset <name>` - (admin360.staff.hpreset) - Reset all history entries of a particular staff.
 
 **Reload Config**
