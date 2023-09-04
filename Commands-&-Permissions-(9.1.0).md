@@ -19,7 +19,7 @@
 ### Staff Commands (admin360.staff.*)
 []: Optional; <>: Compulsory
 
-**STEP 1: Choosing a Request**
+**STEP 1: Picking a Request**
 * `/ticket list` - (admin360.staff.basic) - Display a list of requests in the Pending Queue.
 * `/ticket select <name>` - (admin360.staff.basic) - Hand-pick a request from the Pending Queue.
 * `/ticker next` - (admin360.staff.basic) - Attend to the next request in the Pending Queue.
