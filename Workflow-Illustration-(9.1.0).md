@@ -18,7 +18,7 @@ At this stage, Amy can:
 A staff, named David, proceeds to attend the next help request in the queue, which is Amy's ticket, using `/ticket next`.
 
 Apart from `/ticket next`, David can:
-- manually pick a ticket from the queue using `/ticket pick <name>` based on the info from `/ticket list`. <br>
+- Manually pick a ticket from the queue using `/ticket select <name>` based on the info from `/ticket list`. <br>
 
 [2 options here]
 
@@ -37,7 +37,7 @@ At this stage, David can:
 After all the conversations, David closes the ticket by using `/ticket close`. Amy's ticket is then done-marked. By following this workflow, your staff are able to process tickets one by one and exercise their discretion case-by-case.
 
 Apart from `/ticket close`, David can:
-- Use `/ticket redirect <name>` to redirect the ticket to another staff if he is not able to handle it.
+- Use `/ticket transfer <name>` to transfer the ticket to another staff if he is not able to handle it.
 - Use `/ticket drop` if Amy's request is unreasonable. <br>
 
 [3 options here]
