@@ -48,6 +48,9 @@ You can use hex colour code in any plugins that support legacy '&' colour code. 
 `Conversion: #96c3eb → &x&9&6&c&3&e&b`<br>
 `'&x&9&6&c&3&e&bPermission Denied!'`
 
+As of 9.1.0, the plugin supports the colouring of chat messages with HEX codes on 1.16+ servers.
+Example: `"#e69296Your ping is #c8a2c8%ping% #e69296ms."`
+
 <hr>
 
 This project is released under the [MIT License](https://opensource.org/license/mit/).
