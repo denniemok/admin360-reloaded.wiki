@@ -9,8 +9,8 @@
 []: Optional; <>: Compulsory
 * `/ticket create [details]` - (admin360.player.basic) - Create a new request.
 * `/ticket cancel` - (admin360.player.basic) - Cancel your request.
-* `/ticket status` - (admin360.player.status) - Query your status.
-* `/ticket stats` - (admin360.player.stats) - View overall statistics.
+* `/ticket status` - (admin360.player.status) - Query your request status.
+* `/ticket stats` - (admin360.player.stats) - View request statistics.
 * `/ticket yes` - (admin360.player.basic) - Feedback: Upvote a service.
 * `/ticket no` - (admin360.player.basic) - Feedback: Downvote a service.
 
@@ -24,23 +24,23 @@
 * `/ticket select <name>` - (admin360.staff.basic) - Hand-pick a request from the Pending Queue.
 * `/ticker next` - (admin360.staff.basic) - Attend to the next request in the Pending Queue.
 
-[2 options here: You either pick one or do the next one.]
+[2 options here: You either pick a request or attend to the next one.]
 
 **STEP 2: Processing a Request**
 * `/ticket tp` - (admin360.staff.teleport) - Teleport yourself to the requester.
-* `/ticket info` - (admin360.staff.info) - Retrieve information of the request.
+* `/ticket info` - (admin360.staff.info) - Retrieve details of the request you attended to.
 
 [Use other plugins for the communication part. e.g., `/msg`, `/reply`, etc.]
 
 **STEP 3: Making a Decision**
 * `/ticket transfer <name>` - (admin360.staff.transfer) - Transfer the request to another staff member.
-* `/ticket drop` - (admin360.staff.drop) - Drop the request, especially useful for barring unreasonable requests.
+* `/ticket drop` - (admin360.staff.drop) - Drop the request, especially useful for barring any unreasonable requests.
 * `/ticket close` - (admin360.staff.basic) - Close and done-mark the request.
 
-[3 options here: You either redirect the ticket to someone else, drop it or close it.]
+[3 options here: You either transfer the ticket, drop it or close it.]
 
 **Removal Tools**
-* `/ticket remove <name>` - (admin360.staff.remove) - Remove silently a target from all stages regardless of status.
+* `/ticket remove <name>` - (admin360.staff.remove) - Remove silently the target from all stages regardless of status.
 * `/ticket purge [stage]` - (admin360.staff.purge) - Remove all requests of a particular stage.
 
 [Possible stages: pending (default), attending, completing, all]
@@ -57,9 +57,9 @@
 <hr>
 
 ### Special Remarks
-These permissions are not given to any user groups by default (except for OPs). You will have to manually add the nodes to any suitable permission group(s) on your server. Admin360 will recognise those who have the permission `admin360.staff.basic` as staff when they join the server.
+These permissions are not given to any user groups by default except for OPs. You will have to manually add the nodes to any suitable permission group(s) on your server. Note that Admin360 recognises those who have the permission `admin360.staff.basic` as staff when they join the server.
 
-To prevent boosting, staff with permission `admin360.staff.basic` will be blocked from using the commands `/ticket create` and `/ticket cancel`. This is a hard-coded anti-exploit mechanism. 
+To combat boosting, staff with permission `admin360.staff.basic` are blocked from using the commands `/ticket create` and `/ticket cancel` as a hard-coded anti-exploit mechanism. 
 
 <hr>
 
