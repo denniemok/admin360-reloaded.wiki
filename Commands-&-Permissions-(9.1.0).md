@@ -33,7 +33,7 @@
 [Use other plugins for the communication part. e.g., `/msg`, `/reply`, etc.]
 
 **STEP 3: Making a Decision**
-* `/ticket transfer <name>` - (admin360.staff.transfer) - Transfer the request to another staff.
+* `/ticket transfer <name>` - (admin360.staff.transfer) - Transfer the request to another staff member.
 * `/ticket drop` - (admin360.staff.drop) - Drop the request, especially useful for barring unreasonable requests.
 * `/ticket close` - (admin360.staff.basic) - Close and done-mark the request.
 
@@ -49,7 +49,7 @@
 * `/ticket hpstats [name]` - (admin360.staff.hpstats) - Display honour points statistics.
 * `/ticket hptop [line]` - (admin360.staff.hptop) - Display honour points leaderboard.
 * `/ticket history [line]` - (admin360.staff.history) - Print honour points history, which can be viewed as ticket history.
-* `/ticket hpreset <name>` - (admin360.staff.hpreset) - Reset all history entries of a particular staff.
+* `/ticket hpreset <name>` - (admin360.staff.hpreset) - Reset all history entries of the target.
 
 **Reload Config**
 * `/admin360 reload` - (admin360.staff.reload) - Reload the config file.
@@ -57,7 +57,7 @@
 <hr>
 
 ### Special Remarks
-These permissions are not given to any user groups by default. You have to add them to the suitable permission group(s) by yourself. Admin360 will recognise those who have the permission `admin360.staff.basic` as staff when they join the server.
+These permissions are not given to any user groups by default (except for OPs). You will have to manually add the nodes to any suitable permission group(s) on your server. Admin360 will recognise those who have the permission `admin360.staff.basic` as "staff" when they join the server.
 
 To prevent boosting, staff with permission `admin360.staff.basic` will be blocked from using the commands `/ticket create` and `/ticket cancel`. This is a hard-coded anti-exploit mechanism. 
 
