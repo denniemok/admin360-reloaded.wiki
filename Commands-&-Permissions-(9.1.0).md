@@ -9,7 +9,7 @@
 []: Optional; <>: Compulsory <br>
 * `/ticket create [details]` - (admin360.player.basic) - Create a new request. <br>
 * `/ticket cancel` - (admin360.player.basic) - Cancel your request. <br>
-* `/ticket status` - (admin360.player.status) - Query your request status. <br>
+* `/ticket status` - (admin360.player.status) - Query your status. <br>
 * `/ticket stats` - (admin360.player.stats) - View request statistics. <br>
 * `/ticket yes` - (admin360.player.basic) - Feedback: Upvote a service. <br>
 * `/ticket no` - (admin360.player.basic) - Feedback: Downvote a service.
