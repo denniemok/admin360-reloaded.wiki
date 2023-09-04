@@ -20,20 +20,20 @@
 []: Optional; <>: Compulsory
 
 **STEP 1: Choosing a ticket**
-* `/ticket list` - (admin360.staff.basic) - Display a list of pending requests. A handy tool for `/ticket select`.
-* `/ticket select <name>` - (admin360.staff.basic) - Hand-pick a request from the queue, often based on the info from `/ticket list`.
-* `/ticker next` - (admin360.staff.basic) - Proceed to process the next request in the queue. Good for those who are indecisive.
+* `/ticket list` - (admin360.staff.basic) - Display a list of requests in the Pending Queue. A handy tool for `/ticket select`.
+* `/ticket select <name>` - (admin360.staff.basic) - Hand-pick a request from the Pending Queue.
+* `/ticker next` - (admin360.staff.basic) - Attend to the next request in the Pending Queue. Good for those who are indecisive.
 [2 options here: You either pick one or do the next one.]
 
 **STEP 2: Processing a ticket**
-* `/ticket tp` - (admin360.staff.teleport) - Teleport to the player who opened the ticket that you are processing
-* `/ticket info` - (admin360.staff.info) - Retrieve the details about the ticket that you are processing
+* `/ticket tp` - (admin360.staff.teleport) - Teleport yourself to the requester.
+* `/ticket info` - (admin360.staff.info) - Retrieve information of the request.
 [Use other plugins for the communication part. e.g., `/msg`, `/reply`, etc.]
 
 **STEP 3: Making a decision**
-* `/ticket transfer <name>` - (admin360.staff.transfer) - Transfer the ticket to another staff if it can only be resolved by staff of a senior rank.
-* `/ticket drop` - (admin360.staff.drop) - Drop or abandon the ticket, maybe because the one who opened the ticket asked silly questions or raised unreasonable requests. This can avoid receiving a revenge rating from some bad guys.
-* `/ticket close` - (admin360.staff.basic) - Close and done-mark the ticket.
+* `/ticket transfer <name>` - (admin360.staff.transfer) - Transfer the ticket to another staff.
+* `/ticket drop` - (admin360.staff.drop) - Drop the ticket. Especially useful for rejecting silly questions or unreasonable requests.
+* `/ticket close` - (admin360.staff.basic) - Close and done-mark the request.
 [3 options here: You either redirect the ticket to someone else, drop it or close it.]
 
 **Removal Tools**
