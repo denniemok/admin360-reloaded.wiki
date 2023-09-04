@@ -5,8 +5,8 @@ Right Window: xWindwalker (Staff)
 
 <hr>
 
-### Step 1: Creating Tickets (Player)
-A player, named Amy, opens a support ticket using `/ticket create [details]`. Her request is then added to the next position of the queue following the principle of "First come, first serve".
+### Step 1: Creating Tickets (Player-In-Action)
+A player, named Amy, opens a support ticket using `/ticket create [details]`. Her request is then added to the Pending Queue following the principle of "First come, first serve".
 
 At this stage, Amy can:
 - Cancel the ticket using `/ticket cancel`.
@@ -14,18 +14,18 @@ At this stage, Amy can:
 
 <hr>
 
-### Step 2: Picking Tickets (Staff)
-A staff, named David, proceeds to attend the next help request in the queue, which is Amy's ticket, using `/ticket next`.
+### Step 2: Picking Tickets (Staff-In-Action)
+A staff, named David, proceeds to attend to the next help request in the Pending Queue, which is Amy's ticket, using `/ticket next`.
 
 Apart from `/ticket next`, David can:
-- Manually pick a ticket from the queue using `/ticket select <name>` based on the info from `/ticket list`. <br>
+- Manually select a ticket from the Pending Queue using `/ticket select <name>` based on the info from `/ticket list`. <br>
 
 [2 options here]
 
 <hr>
 
-### Step 3: Processing Tickets (Staff)
-He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned players before closing the case, e.g., using `/msg` in-game.
+### Step 3: Processing Tickets (Staff-In-Action)
+He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned clients before closing the case, e.g., using `/msg` in-game.
 
 At this stage, David can:
 - Teleport to Amy using `/ticket tp`.
@@ -34,7 +34,7 @@ At this stage, David can:
 <hr>
 
 ### Step 4: Closing Tickets (Staff)
-After all the conversations, David closes the ticket by using `/ticket close`. Amy's ticket is then done-marked. By following this workflow, your staff are able to process tickets one by one and exercise their discretion case-by-case.
+After all the conversations, David closes the ticket using `/ticket close`. Amy's ticket is then done-marked. By following this workflow, your staff are able to process tickets one by one and exercise their discretion case-by-case.
 
 Apart from `/ticket close`, David can:
 - Use `/ticket transfer <name>` to transfer the ticket to another staff if he is not able to handle it.
@@ -45,7 +45,7 @@ Apart from `/ticket close`, David can:
 <hr>
 
 ### Step 5: Giving Feedback (Player)
-To ensure service quality, Amy is asked to give feedback about her service experience. David receives an honour point because Amy upvotes his service by typing `/ticket yes`. A Green Creeper Firework is launched right at David's location to congratulate him.
+To ensure service quality, Amy is asked to give a review regarding her service experience. David receives an honour point because Amy upvotes his service by typing `/ticket yes`. A Green Creeper Firework is launched right at David's location to congratulate him.
 
 Apart from `/ticket yes`, Amy can:
 - Use `/ticket no` to give David a bad rating if he isn't helpful at all. <br>
