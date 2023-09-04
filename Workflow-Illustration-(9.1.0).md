@@ -6,11 +6,11 @@ Right Window: xWindwalker (Staff)
 <hr>
 
 ### Step 1: Creating Tickets (Player-In-Action)
-A player, named Amy, opens a support ticket using `/ticket create [details]`. Her request is then added to the Pending Queue following the principle of "First come, first serve".
+Suppose a player, named Amy, opens a ticket using `/ticket create [details]`. Her request is then added to the Pending Queue following the principle of "First come, first serve".
 
 At this stage, Amy can:
-- Cancel the ticket using `/ticket cancel`.
-- Check the ticket status using `/ticket status`.
+- Cancel her ticket using `/ticket cancel`.
+- Check her ticket status using `/ticket status`.
 
 <hr>
 
