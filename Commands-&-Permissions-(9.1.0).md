@@ -36,12 +36,14 @@
 * `/ticket transfer <name>` - (admin360.staff.transfer) - Transfer the ticket to another staff.
 * `/ticket drop` - (admin360.staff.drop) - Drop the ticket. Especially useful for rejecting unreasonable requests.
 * `/ticket close` - (admin360.staff.basic) - Close and done-mark the request.
+
 [3 options here: You either redirect the ticket to someone else, drop it or close it.]
 
 **Removal Tools**
-* `/ticket purge [type]` - (admin360.staff.purge) - Remove all tickets in a particular stage. <br>
-Possible type: pending, attending, completing, all
-* `/ticket delete <name>` - (admin360.staff.delete) - Delete silently a target from all stages regardless of his/her ticket status.
+* `/ticket delete <name>` - (admin360.staff.delete) - Delete silently a target from all stages regardless of status.
+* `/ticket purge [type]` - (admin360.staff.purge) - Remove all tickets in a particular stage.
+
+[Possible types: pending, attending, completing, all]
 
 **Honor Points System**
 * `/ticket hpstats [name]` - (admin360.staff.hpstats) - Display honour points statistics.
