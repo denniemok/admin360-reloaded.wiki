@@ -1,7 +1,7 @@
 ### General Commands
-* `/ticket`, `/ticket help` - (no permission) - Display a list of commands
-* `/admin360 help` - (no permission) - Display a list of commands
-* `/admin360` - (no permission) - Display Admin360 information
+* `/ticket`, `/ticket help` - (no permission) - Display a list of commands.
+* `/admin360 help` - (no permission) - Display a list of commands.
+* `/admin360` - (no permission) - Display Admin360 information.
 * `/request`, `/helpop` - (no permission) - Aliases of /ticket.
 
 <hr>
