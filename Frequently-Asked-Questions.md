@@ -16,6 +16,8 @@ Everything is stored in the database, either with SQLite or MySQL. For SQLite, i
 ### Does this plugin support UUID?
 No, this plugin stores records based on case-sensitive names of players. If someone changes their name and wants their stats back, you will have to do the transfer manually using tools like [DB Browser for SQLite](https://sqlitebrowser.org/). (Tips: Use the UPDATE SQL command).
 
+But we do look forward to implement this change in future updates.
+
 <hr>
 
 ### How to set up a custom command alias?
