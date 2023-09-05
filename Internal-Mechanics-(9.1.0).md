@@ -1,6 +1,6 @@
 1. Admin360 uses 4 major stages (i.e., status) and data structures (i.e., queue and list) to administer requests:
 
--- **Pending**: The Pending Queue holds all Pending Requests that await processing (i.e., not attended to by staff).
+- **Pending**: The Pending Queue holds all Pending Requests that await processing (i.e., not attended to by staff).
 - **Attending**: The Attending List holds all Attending Requests that are currently in progress (i.e., attended to by staff).
 - **Completing**: The Completing List holds all Closed Requests that await user review (i.e., feedback not received).
 - **Completed**: Completed requests are not managed in Memory. Instead, they exist in the database so all historical entries there can be referred to this stage.
