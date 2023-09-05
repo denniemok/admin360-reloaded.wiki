@@ -2,7 +2,7 @@
 **Foster Disciplined And Quality Service** <br>
 _Automated Queuing, Status Queries, Organised Notifications and Informative Statistics_
 
-The support ticket module empowers your players to seek assistance from your staff by creating support tickets while they are online. These tickets are automatically added to the queue based on the "First come, first serve" principle to ensure fairness. As a result, your staff can prioritize providing help rather than deliberating on determining the next in line. Additionally, peripheral features such as the ability to cancel or delete tickets, along with the option to view the status and statistics of the current system, are included, creating a comprehensive and efficient help-request processing system. This capability enables you to deliver top-notch service and ensure a high-quality experience for your players.
+The support ticket module empowers your players to seek assistance from staff by creating support tickets while they are online. These tickets are automatically added to the queue based on the "First come, first serve" principle to ensure fairness. As a result, your staff can prioritize providing help rather than deliberating on determining the next in line. Additionally, peripheral features such as the ability to cancel or delete tickets, along with the option to view the status and statistics of the current system, are included, creating a comprehensive and efficient help-request processing system. This capability enables you to deliver top-notch service and ensure a high-quality experience for your players.
 
 <hr>
 
