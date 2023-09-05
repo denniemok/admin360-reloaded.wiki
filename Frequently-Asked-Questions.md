@@ -46,11 +46,12 @@ This issue has been addressed in 9.1.0.
 <hr>
 
 ### How to use hex colour code?
-You can use hex colour code in any plugins that support legacy '&' colour code. Let's say you want to give a light blue colour for a message, something like #96c3eb. You just have to put &x&9&6&c&3&e&b in front of that message and it will work! <br>
-Conversion: `#96c3eb → &x&9&6&c&3&e&b`<br>
-`'&x&9&6&c&3&e&bPermission Denied!'`
+You can use hex colour code in any plugins that support legacy '&' colour code. Let's say you want to give a light blue colour for a message, something like #96c3eb. You just have to put &x&9&6&c&3&e&b in front of that message and it will work!
 
-HEX colour support for 1.16+ servers has been added in 9.1.0.<br>
+Conversion: `#96c3eb → &x&9&6&c&3&e&b` Example: `'&x&9&6&c&3&e&bPermission Denied!'`
+
+HEX colour support for 1.16+ servers has been added in 9.1.0.
+
 Example: `"#e69296This is a #c8a2c8test #e69296message."`
 
 <hr>
