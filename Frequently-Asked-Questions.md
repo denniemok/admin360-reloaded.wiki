@@ -32,14 +32,16 @@ $1 here means parsing all latter arguments from the old command to the new comma
 <hr>
 
 ### I got garbled messages â–²!
-If you are having issues with garbled characters in the config.yml because maybe you have typed in some special Unicode symbols or some Chinese texts (e.g., â–² = ▲), then try adding the "-Dfile.encoding=UTF-8" java flag to the startup script of your server, just like this:<br>
-`java -Dfile.encoding=UTF-8 -jar server.jar`<br>
+If you are having issues with garbled characters in the config.yml because maybe you have typed in some special Unicode symbols or some Chinese texts (e.g., â–² = ▲), then try adding the "-Dfile.encoding=UTF-8" java flag to the startup script of your server, just like this: `java -Dfile.encoding=UTF-8 -jar server.jar`
+
 This issue often happens if you run your server on Mircosoft Windows.
 
 <hr>
 
-### I got the "Plugin Admin360-Reloaded does not specify an api-version." error in the console. Does it matter?
+### I got the "Plugin Admin360-Reloaded does not specify an api-version." error in the console.
 Just ignore that silly warning because the plugin will still work without any problems. That warning actually tells you that Spigot will run Admin360 on the legacy layer instead of the new API since Admin360 is a legacy plugin built against the legacy version. I know it's very easy from my side to specify a particular api-version. But if I ever do so, I will have to release a separate.jar for each of the versions, which is not something very ideal.
+
+This issue has been addressed in 9.1.0.
 
 <hr>
 
@@ -48,7 +50,7 @@ You can use hex colour code in any plugins that support legacy '&' colour code. 
 Conversion: `#96c3eb → &x&9&6&c&3&e&b`<br>
 `'&x&9&6&c&3&e&bPermission Denied!'`
 
-As of 9.1.0, the plugin supports the colouring of chat messages with HEX codes on 1.16+ servers.<br>
+HEX colour support for 1.16+ servers has been added in 9.1.0.<br>
 Example: `"#e69296This is a #c8a2c8test #e69296message."`
 
 <hr>
