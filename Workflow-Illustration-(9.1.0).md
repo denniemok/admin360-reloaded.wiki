@@ -1,7 +1,7 @@
 Left Window: PPT_T (Player)
 Right Window: xWindwalker (Staff)
 
-![](https://proxy.spigotmc.org/285b7eeb769930dae575bd658bd462b2afac6b4d?url=https%3A%2F%2Fi.imgur.com%2FkSNRrC0.gif)
+![](https://i.imgur.com/oVac8QS.gif)
 
 <hr>
 
