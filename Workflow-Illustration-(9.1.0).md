@@ -1,6 +1,6 @@
 Left Window: PPT_T (Player) | Right Window: xWindwalker (Admin)
 
-![](https://i.imgur.com/oVac8QS.gif)
+![](https://proxy.spigotmc.org/2cb65dc75f32498eb27726713d49e921e8b6377a?url=https%3A%2F%2Fi.imgur.com%2FoVac8QS.gif)
 
 <hr>
 
