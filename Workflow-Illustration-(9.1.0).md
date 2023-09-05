@@ -15,17 +15,19 @@ At this stage, Amy can:
 <hr>
 
 ### Step 2: Picking Tickets (Staff-In-Action)
-A staff, named David, proceeds to attend to the next help request in the Pending Queue, which is Amy's ticket, using `/ticket next`.
+Suppose a staff, named David, proceeds to attend to the next help request in the Pending Queue using `/ticket next`.
+
+Assume Amy's ticket is at the head of the queue. Her request is then removed from the Pending Queue and added to the Attending List.
 
 Apart from `/ticket next`, David can:
-- Manually select a ticket from the Pending Queue using `/ticket select <name>` based on the info from `/ticket list`. <br>
+- Manually pick a ticket from the Pending Queue using `/ticket select <name>` based on the info from `/ticket list`. <br>
 
 [2 options here]
 
 <hr>
 
 ### Step 3: Processing Tickets (Staff-In-Action)
-He is then teleported to Amy's location by Admin360. Please note that Admin360 does not provide a chat channel function. Your staff will have to figure out how to help their assigned clients before closing the case, e.g., using `/msg` in-game.
+David is then teleported to Amy's location by Admin360. Note that Admin360 does not provide a chat channel function. Your staff will have to make use of existing tools on the server to help their assigned clients before closing the case, e.g., using `/msg` in-game.
 
 At this stage, David can:
 - Teleport to Amy using `/ticket tp`.
@@ -34,7 +36,9 @@ At this stage, David can:
 <hr>
 
 ### Step 4: Closing Tickets (Staff-In-Action)
-After all the conversations, David closes the ticket using `/ticket close`. Amy's ticket is then done-marked. By following this workflow, your staff are able to process tickets one by one and exercise their discretion case-by-case.
+After all the conversations, David closes (done-marked) the case using `/ticket close`. At this moment, Amy's request is removed from the Attending List and added to the Completing List.
+
+By following this simple workflow, your staff are able to process tickets one by one and exercise their discretion case-by-case.
 
 Apart from `/ticket close`, David can:
 - Use `/ticket transfer <name>` to transfer the ticket to another staff if he is not able to handle it.
