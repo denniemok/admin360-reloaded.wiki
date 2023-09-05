@@ -25,7 +25,9 @@ Apart from `/ticket next`, David can:
 <hr>
 
 ### Step 3: Processing Tickets (Staff-In-Action)
-David is then teleported to Amy's location by Admin360. Note that Admin360 does not provide a chat channel function. Your staff will have to make use of available tools on the server to help the requesters, e.g., using `/msg` in-game.
+David is then teleported to Amy's location by Admin360.
+
+Note that Admin360 does not provide a chat channel function. Staff will have to make use of available tools on the server to help the requesters out, e.g., using `/msg` in-game.
 
 At this stage, David can:
 - Teleport to Amy using `/ticket tp`.
@@ -45,7 +47,9 @@ Apart from `/ticket close`, David can:
 <hr>
 
 ### Step 5: Giving Feedback (Player-In-Action)
-To ensure service quality, Amy is asked to give a review regarding her service experience. Suppose Amy upvotes David's service using `/ticket yes`
+To ensure service quality, Amy is asked to give a review regarding her service experience.
+
+Suppose Amy upvotes David's service using `/ticket yes`. Her request is then removed from the Completing List and added to the database.
 
 David receives an honour point with a Green Creeper Firework launched right at his location to congratulate him.
 
