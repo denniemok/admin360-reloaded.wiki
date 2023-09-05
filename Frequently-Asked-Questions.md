@@ -1,3 +1,8 @@
+### Is this just "another" ticket plugin?
+Not quite really. Although we call the thingy that a player opens a "ticket", it's actually more accurate if we call that thingy a "real-time help request". In fact, Admin360 is more like an extended version of /helpop because it only handles active requests from players who are online. So, technically speaking, it's a real-time request management system designed for a busy server that requires administering a whole lot of in-game requests. Admin360 also includes a feedback and statistics system so that you can always keep track of how your staff team performs, as well as to keep your staff motivated at work. Overall, it's a pretty simple yet fully functional service experience add-on for your server!
+
+<hr>
+
 ### My config.yml keeps regenerating! 
 Opps! It seems that you have messed up with YAML formatting! Try to use an advanced text editor like [Sublime Text](https://www.sublimetext.com/) or Notepad++ that comes with an error detection feature to edit your .yml files. Additionally, you may have a look at your console to see if there are any hints about the line number where the formatting error is located.
 
