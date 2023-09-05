@@ -47,7 +47,7 @@ This issue has been addressed in 9.1.0.
 
 <hr>
 
-### How to use HEX colour codes?
+### How to use HEX colour codes in config.yml?
 You can use HEX codes in any plugins that support legacy '&' colouring. Let's say you want to give a light blue colour for a message, something like #96c3eb. You just have to put &x&9&6&c&3&e&b in front of that message and it will work!
 
 Conversion: `#96c3eb → &x&9&6&c&3&e&b` Example: `'&x&9&6&c&3&e&bPermission Denied!'`
