@@ -1,5 +1,4 @@
-Left Window: PPT_T (Player)
-Right Window: xWindwalker (Staff)
+Left Window: PPT_T (Player) | Right Window: xWindwalker (Admin)
 
 ![](https://i.imgur.com/oVac8QS.gif)
 
