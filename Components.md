@@ -2,9 +2,7 @@
 **Foster Disciplined And Quality Service** <br>
 _Automated Queuing, Status Queries, Organised Notifications and Informative Statistics_
 
-The support ticket module enables your players to seek help from staff by creating a support ticket when they are online. New tickets are automatically put in the queue with respect to the "First come, first serve" principle to ensure fairness. This also allows your staff to focus more on helping instead of having to think about who should be helped first or who should be the next.
-
-Peripheral functions such as the ability to cancel or delete tickets, alongside the option to view status and statistics, are included to empower Admin360 as a fully functional and efficient help-request management system. With Admin360, delivering quality service in-game becomes possible.
+The support ticket module enables your players to seek help from staff by creating a support ticket when they are online. New tickets are automatically put in the queue with respect to the "First come, first serve" principle to ensure fairness. This also allows your staff to focus more on helping instead of having to think about who should be helped first or who should be the next. Peripheral functions such as the ability to cancel or delete tickets, alongside the option to view status and statistics, are included to empower Admin360 as a fully functional and efficient help-request management system. With Admin360, delivering quality service in-game becomes possible.
 
 <hr>
 
