@@ -40,19 +40,19 @@
 
 [3 options here: You either transfer the ticket, drop it or close it.]
 
-**Removal Tools**
+**Request Removal**
 * `/ticket remove <name>` - (admin360.staff.remove) - Remove silently the target from all stages regardless of status.
 * `/ticket purge [stage]` - (admin360.staff.purge) - Remove all requests of a particular stage.
 
 [Possible stages: pending (default), attending, completing, all]
 
-**Honour Points System**
+**Honour Point System**
 * `/ticket hpstats [name]` - (admin360.staff.hpstats) - Display honour points statistics.
 * `/ticket hptop [line]` - (admin360.staff.hptop) - Display honour points leaderboard.
 * `/ticket history [line]` - (admin360.staff.history) - Print honour points history, which can be viewed as ticket history.
 * `/ticket hpreset <name>` - (admin360.staff.hpreset) - Reset all history entries of the target.
 
-**Reload Config**
+**Config Reloading**
 * `/admin360 reload` - (admin360.staff.reload) - Reload the config file.
 
 <hr>
