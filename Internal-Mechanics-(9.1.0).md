@@ -11,11 +11,12 @@
 
 4. Incomplete requests will be voided on player leave. When a player leaves the server, he or she will be removed entirely from the request system regardless of his or her ticket's in-memory status.
 
-- What Admin360 does is manage the transition between these stages.
-- When a ticket is created, the request is added to the Pending Queue.
-- When a staff attends to the request, it is moved from the Pending Queue to the Attending List, hence the status transition from Pending to Attending.
-- When the ticket closes, the request is removed from the Attending List and added to the Completing List, hence the status transition from Attending to Completing.
-- Once a review is received, the request is removed from the Completing List and saved to the database. At this stage, the request is considered Completed.
+5. What Admin360 does is manage the transition between these stages.
+
+- **When a ticket is created**, the request is added to the Pending Queue.
+- **When a staff attends to the request**, it is moved from the Pending Queue to the Attending List, hence the status transition from Pending to Attending.
+- **When the ticket closes**, the request is removed from the Attending List and added to the Completing List, hence the status transition from Attending to Completing.
+- **Once a review is received**, the request is removed from the Completing List and saved to the database. At this stage, the request is considered Completed.
 
 5. When a player joins the server, if he or she has the permission "admin360.staff.basic", he or she will be added to the Staff List to receive staff-wide notifications.
 
