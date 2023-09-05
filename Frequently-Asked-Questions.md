@@ -23,7 +23,7 @@ However, we do look forward to implementing UUID support in future updates.
 ### How to set up a custom command alias?
 Let's say you don't want `/ticket` to be the primary command. You want `/request` instead. How to do that? Well, it's something quite simple to do.
 
-**Step 1**: Find a file called "commands.yml" in your server repository. Open it with a text editor.
+**Step 1**: Find a file named `commands.yml` in your server repository. Open it with a text editor.
 
 **Step 2**: Edit it according to the example below and save it.<br>
 $1 here means parsing all latter arguments from the old command to the new command so that under all conditions `/request xxx` is the same as `/ticket xxx`. 
@@ -35,7 +35,7 @@ $1 here means parsing all latter arguments from the old command to the new comma
 <hr>
 
 ### I got garbled messages â–²!
-If you are having issues with garbled characters in the config.yml because maybe you have typed in some special Unicode symbols or some Chinese texts (e.g., â–² = ▲), then try adding the "-Dfile.encoding=UTF-8" java flag to the startup script of your server, just like this: `java -Dfile.encoding=UTF-8 -jar server.jar`
+If you are having issues with garbled characters in the config.yml because maybe you have typed in some special Unicode symbols or some Chinese texts (e.g., â–² = ▲), then try adding the `-Dfile.encoding=UTF-8` java flag to the startup script of your server, just like this: `java -Dfile.encoding=UTF-8 -jar server.jar`
 
 This issue often happens if you run your server on Mircosoft Windows.
 
