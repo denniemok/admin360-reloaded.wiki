@@ -5,6 +5,8 @@ Right Window: xWindwalker (Staff)
 
 <hr>
 
+## hi
+
 ### Step 1: Creating Tickets (Player-In-Action)
 Suppose a player, named Amy, opens a ticket using `/ticket create [details]`. Her request is then added to the Pending Queue with respect to the "First come, first serve" principle.
 
